@@ -8,7 +8,9 @@ The central resource is access to temperature information already present in a b
 2. **[Locality converse](locality_converse.md).** Group the entire apparatus and contacted region into a single boundary block. Locality then limits the temperature distinguishability available to the complete experiment. A relative-entropy estimate for restricted Gaussian thermal states and a two-point testing argument turn this into a global estimation lower bound.
 3. **[Counted sensor and attainment](counted_sensor.md).** Derive the physical spin count distribution and the linear temperature response of the detuned detector, including at zero field. Combine a calibrated count estimator with an initial block-energy measurement to attain the joint spatial and temporal order.
 4. **[Physical consequences](physical_consequences.md).** Interpret the result as a limit on information acquisition from a fixed bath contact. Compare the microscopic experiment with controlled Markov models, and identify the assumptions that change the conclusion.
-5. **[Low-temperature law](low_temperature.md).** Resolve the constants' temperature dependence for a fixed interior gapless field. Compress the thermal spectral distinguishability to get a complete-output converse, and measure energy-selective packets to attain the bound in space or time.
+5. **[Low-temperature law](low_temperature.md).** Resolve the constants' temperature dependence for a fixed interior gapless field. Compress the thermal spectral distinguishability to get a complete-output converse, and measure energy-selective packets to attain the spatial bound. The packets also give a coherent temporal receiver.
+
+6. **[One counted spin at low temperature](cold_counted_sensor.md).** Tune one detector to the thermal energy window, derive its finite-time count response, and attain the same temporal rate using constant coherent memory.
 
 ## Proof dependencies and attribution
 

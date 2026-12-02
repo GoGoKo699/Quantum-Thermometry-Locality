@@ -1,0 +1,114 @@
+# One counted spin for the low-temperature limit
+
+A single boundary spin can attain the temporal part of the [cold-octave minimax law](low_temperature.md#uniform-minimax-law). It exchanges excitations with the same initially thermal chain throughout the experiment. Its reset events form a cumulative count. The apparatus uses one coherent spin independent of elapsed time, one ideal monitored vacuum drain, and a classical counter.
+
+## Result and detector settings
+
+Use the known XX half-chain field with $`|\nu|\lt 2`$ and the known inverse-temperature octave $`b\in[B,2B]`$. The time budget is $`\tau=Jt/\hbar`$. There are constants $`B_0,C\gt 0`$ depending only on the field. For all $`B\ge B_0`$ and $`\tau\ge0`$, the spin and count estimator constructed below obey
+
+```math
+\sup_{b\in[B,2B]}
+\mathbb E_b[(\log\widehat b-\log b)^2]
+\le C\min\left\{1,\frac{B}{1+\tau}\right\}.
+```
+
+The unrestricted one-contact converse has the same order. The sensor occupies site zero and starts in vacuum. In units of the bath hopping $`J`$, its exchange magnitude with site one is $`g`$, its onsite energy is $`\varepsilon`$, and its monitored jump is $`\ell=\sqrt{\kappa}\,\sigma_0^-`$ in dimensionless time. Put
+
+```math
+\lambda=B^{-1},\qquad
+\eta_\nu=\frac{1}{\sqrt{4-\nu^2}},\qquad
+\varepsilon_\nu=1+\frac{\eta_\nu\nu}{2},
+\qquad
+g^2=\lambda\eta_\nu,\qquad
+\kappa=\lambda,\qquad
+\varepsilon=\lambda\varepsilon_\nu.
+```
+
+The known field and octave determine these settings before the experiment. Their physical values are $`Jg`$ for the exchange, $`J\varepsilon`$ for the onsite energy, and $`J\kappa/\hbar`$ for the reset rate. The count law and vacuum preparation are those of the [physical spin instrument](counted_sensor.md#2-the-actual-spin-count-has-a-determinant-law). The jump acts at the Jordan–Wigner endpoint. The proof of that law only uses number conservation of the Hamiltonian and the form of the vacuum reset, so it applies with the exchange and energy above.
+
+## Exact response on the thermal time scale
+
+Let $`h`$ be the one-particle sensor–bath Hamiltonian, $`P_0=|0\rangle\langle0|`$, and
+
+```math
+K_\tau=e^{(-ih-\kappa P_0/2)\tau},\qquad
+u_\tau=K_\tau^*|0\rangle,\qquad
+A_\lambda(s)=\langle0|u_{s/\lambda}\rangle.
+```
+
+Extend $`A_\lambda`$ by zero to negative scaled time $`s`$. The identity
+$`\frac{d}{d\tau}\|u_\tau\|^2=-\kappa|\langle0|u_\tau\rangle|^2`$
+gives $`\|A_\lambda\|_2^2\le 1`$. Define the unnormalized Fourier transform by $`F_\lambda(p)=\int_0^\infty e^{-ips}A_\lambda(s)\,ds`$ in $`L^2`$. For the original half-chain Hamiltonian $`h_B`$, write $`m_\nu(z)=\langle1|(z-h_B)^{-1}|1\rangle`$. Its endpoint density is
+
+```math
+w_\nu(E)=\frac{\sqrt{4-(E-\nu)^2}}{2\pi}
+\quad\text{for }|E-\nu|\lt2
+```
+
+and zero outside the band. The boundary resolvent formula in the [fixed-interval calculation](counted_sensor.md#detuned-thermal-response-at-any-known-field) gives $`|m_\nu(E-i0)|\le1`$ on the whole real line. Inside the band its real and imaginary parts are $`(E-\nu)/2`$ and $`\pi w_\nu(E)`$.
+
+Insert $`e^{-\delta s}`$ in the Fourier integral, with $`\delta\gt0`$. The Laplace transform of the contraction semigroup, followed by the Schur complement on site zero, evaluates the regularized expression at $`z=\lambda(p-i\delta)`$. Its $`L^2`$ limit follows from Plancherel. The pointwise boundary limit has a nonzero denominator because its imaginary part has magnitude at least $`1/2`$. These limits identify
+
+```math
+F_\lambda(p)=
+\frac{-i}{p-\varepsilon_\nu-\eta_\nu m_\nu(\lambda p-i0)-i/2}.
+```
+
+At $`E=0`$, the real self-energy cancels the field-dependent part of $`\varepsilon_\nu`$, and $`\eta_\nu\pi w_\nu(0)=1/2`$. The limiting denominator is $`p-1-i`$. Both denominators have magnitude bounded below by a positive field-dependent constant times $`1+|p|`$: the loss bounds the imaginary part and the bounded self-energy controls the large-$`|p|`$ region. Near zero the boundary value of the resolvent is Lipschitz since zero lies strictly inside the band. Together with its global bound, this gives
+
+```math
+|m_\nu(\lambda p-i0)-m_\nu(0-i0)|
+\le C_\nu\min\{\lambda|p|,1\},
+\qquad
+\|F_\lambda-F_0\|_2\le C_\nu\lambda.
+```
+
+For the second inequality, subtract the reciprocal denominators, divide by their product, and use square integrability of $`|p|/(1+|p|)^2`$. Here $`F_0`$ is the transform of $`A_0(s)=e^{(i-1)s}`$ for $`s\ge0`$. If $`F_{\lambda,s}`$ denotes the transform of the amplitude truncated to $`[0,s]`$, Plancherel gives the same order of error between $`F_{\lambda,s}`$ and $`F_{0,s}`$, uniformly over all $`s\ge0`$.
+
+## Count sensitivity and estimation
+
+Write $`\theta=b/B\in[1,2]`$ and let
+
+```math
+q_\theta(p)=\frac{\theta p}{4\cosh^2(\theta p/2)}.
+```
+
+At bath energy $`E=\lambda p`$, this is the negative log-$`b`$ derivative of the initial Fermi occupation. Duhamel's formula expresses the bath component of $`u_{s/\lambda}`$ in the spectral representation generated by $`|1\rangle`$. Its squared modulus at energy $`E`$ is $`g^2\lambda^{-2}|F_{\lambda,s}(E/\lambda)|^2`$. Consequently the negative log-$`b`$ derivative of the unconditional sensor occupation at that time is
+
+```math
+I_\lambda(s,\theta)
+=\eta_\nu\int_{\mathbb R}
+w_\nu(\lambda p)\,q_\theta(p)\,|F_{\lambda,s}(p)|^2\,dp.
+```
+
+This uses the initial covariance of the uncoupled thermal bath and the actual vacuum sensor. The prefactor is $`g^2/\lambda=\eta_\nu`$ after changing variables in the endpoint spectral integral. Define $`I_0`$ by replacing the density by $`w_\nu(0)`$ and the transform by $`F_{0,s}`$. The weighted density error $`|[w_\nu(\lambda p)-w_\nu(0)]q_\theta(p)|`$ is uniformly $`O_\nu(\lambda)`$ because the density is locally Lipschitz and the thermal factor decays exponentially at large $`|p|`$. The truncated transforms have uniformly bounded $`L^2`$ norms. Applying Cauchy–Schwarz to the difference of their squared magnitudes gives
+
+```math
+\sup_{s\ge0,\ \theta\in[1,2]}
+|I_\lambda(s,\theta)-I_0(s,\theta)|\le C_\nu\lambda.
+```
+
+As $`s`$ increases, the truncated exponential response approaches its full transform in $`L^2`$ with exponentially small error. Therefore $`I_0(s,\theta)`$ converges uniformly on the octave to
+
+```math
+I_\infty(\theta)=\frac{1}{2\pi}\int_{\mathbb R}
+\frac{q_\theta(p)}{1+(p-1)^2}\,dp.
+```
+
+The temperature derivative $`q_\theta`$ is odd and positive for $`p\gt0`$. The Lorentzian weight at $`p\gt0`$ exceeds its value at $`-p`$. Pairing the two signs gives $`I_\infty(\theta)\gt0`$. Its continuity in $`\theta`$ gives a strictly positive minimum on the closed octave. Thus $`I_\lambda(s,\theta)`$ has a uniform positive lower bound whenever $`s`$ and $`B`$ exceed fixed thresholds. The argument takes the rescaled limit with a uniform bound over elapsed time, including times proportional to $`B`$.
+
+The mean count $`\mu_\tau(b)`$ is the integral of the unconditional sensor occupation times $`\kappa`$. Since $`\kappa=\lambda`$, its negative log-$`b`$ derivative is $`\int_0^{\lambda\tau}I_\lambda(s,\theta)\,ds`$. Before the fixed scaled startup time the absolute sensitivity is bounded by a constant, using the norm of $`q_\theta`$ and contractivity of $`K_\tau`$. Increasing the startup threshold by a constant absorbs this contribution. For every $`\tau/B`$ above the resulting threshold, we obtain
+
+```math
+-\partial_{\log b}\mu_\tau(b)\ge c_\nu\frac{\tau}{B},
+\qquad
+\mathrm{Var}_b(N_\tau)\le\frac{\tau}{B}.
+```
+
+The variance bound uses the determinant law. It allows correlations in the count record. Clip the observed count to the known range of the mean and invert the mean in the log-temperature coordinate. The squared error is bounded by the variance divided by the square of the minimum slope, giving order $`B/\tau`$. Below the startup threshold the octave midpoint has bounded squared error. Taken together these estimates prove the stated all-time upper bound, and the [one-contact converse](low_temperature.md#converse) gives the matching minimax order.
+
+## Resources and scope
+
+The width of the detector resonance is of order $`J/B`$ in energy units. Tuning its center to the positive side of the Fermi level makes each selected excitation carry a net thermal response. The mean and variance bounds charge elapsed detector time, including startup. Classical storage can retain just the running count, with a register that grows with the count, and quantum storage stays at one spin. The [lead construction](low_temperature.md#one-site-temporal-readout) uses coherent output modes and terminal measurements as a second way to reach the same rate.
+
+The calibrated field and octave, ideal continuous counting, and one initially thermal half-chain are the resources used here. Finite detector cadence, imperfect monitoring, unknown field and operating exactly at a band edge require separate analysis. The [finite checks](../verification/README.md) compare the physical count distribution and the scaled one-particle response in finite systems.

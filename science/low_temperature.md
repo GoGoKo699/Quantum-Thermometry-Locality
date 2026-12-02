@@ -1,6 +1,6 @@
 # The low-temperature scale for local thermometry
 
-A cold gapless chain carries temperature information in a narrow band around the Fermi energy. A spatial thermometer can resolve the band by measuring a large enough region. With one fixed contact, an auxiliary chain can collect energy-selective wave packets over time.
+A cold gapless chain carries temperature information in a narrow band around the Fermi energy. A spatial thermometer resolves the band by measuring a large enough region. At one fixed contact, a tuned counted spin filters the thermal band over time. An auxiliary chain collecting energy-selective wave packets gives a coherent alternative.
 
 ## Uniform minimax law
 
@@ -16,7 +16,7 @@ c\min\{1,B/(r+\tau)\}
 \end{aligned}
 ```
 
-The inequalities hold when the temperature, footprint and time vary together. The lower bound covers the complete output of arbitrary admissible adaptive experiments. The upper bound uses an immediate spatial readout or an auxiliary XX lead connected to one bath site. The lead is initially in vacuum and its length scales with the time budget. Its terminal mode measurement uses the instantaneous internal readout permitted in the model.
+The inequalities hold when the temperature, footprint and time vary together. The lower bound covers the complete output of arbitrary admissible adaptive experiments. The upper bound uses an immediate spatial readout or a [single counted spin](cold_counted_sensor.md) connected to one bath site. The counted receiver uses ideal monitored vacuum reset and a total count. A second temporal construction uses a vacuum XX lead of length proportional to the elapsed time and an instantaneous terminal mode measurement.
 
 At one fixed contact, attaining a fixed sufficiently small relative error takes time of order $`\hbar/(k_{\mathrm B}T)`$. With spatial access alone, the footprint instead has order $`J/(k_{\mathrm B}T)`$. Clipping estimates to the known octave makes squared relative error comparable to squared log error.
 
@@ -73,6 +73,8 @@ Use the [complete-record truncation](locality_converse.md#truncating-the-complet
 Take $`b=B`$ and $`b'=Be^\delta`$, with $`\delta=a\min\{1,\sqrt{B/R}\}`$ and a sufficiently small fixed $`a\le\log 2`$. The two complete outputs have trace distance at most $`1/2`$. An estimator induces a test by choosing the nearest log temperature. A wrong decision incurs squared error at least $`\delta^2/4`$, and at least one hypothesis has error probability at least $`1/4`$. Thus the risk is at least $`\delta^2/16`$. Since $`R`$ is comparable to $`r+\tau`$ for $`r\ge1`$, this proves the lower bound for every budget, including operational limits of finite experiments.
 
 ## Attaining receiver
+
+The [counted-spin proof](cold_counted_sensor.md) attains the temporal rate with one sensor spin. The packet argument below gives the spatial construction and a coherent temporal alternative.
 
 ### Energy-selective packets
 
@@ -134,4 +136,4 @@ Choose the receiver according to the larger of $`r`$ and $`\tau`$. Above a field
 
 The time dependence comes from ballistic transport at nonzero Fermi velocity. The temperature dependence comes from resolving modes within an energy of order $`1/B`$ of the Fermi level. The finite packet proof turns this phase-space count into an estimator for the one-bath experiment.
 
-At a band edge the Fermi velocity vanishes and a different analysis is needed. The [fixed-interval theorem](model_and_results.md) continues to apply at every known field. Attainment with a fixed-size detector and the exact minimax coefficient remain open. See the [literature comparison](../references/RELATED_WORK.md#low-temperature-resource-scaling) and the [finite checks](../verification/README.md).
+At a band edge the Fermi velocity vanishes and a different analysis is needed. The [fixed-interval theorem](model_and_results.md) continues to apply at every known field. The effect of finite detector cadence and the exact minimax coefficient remain open. See the [literature comparison](../references/RELATED_WORK.md#low-temperature-resource-scaling) and the [finite checks](../verification/README.md).

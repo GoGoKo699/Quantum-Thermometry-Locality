@@ -50,7 +50,8 @@ def spin_chain(sites: int, nu: float):
 
 
 def spin_count_distribution(bath_sites: int, nu: float, b: float,
-                            kappa: float, tau: float, detuning: float):
+                            kappa: float, tau: float, detuning: float,
+                            exchange_strength: float = 1.0):
     bath_hamiltonian, _, _ = spin_chain(bath_sites, nu)
     thermal = expm(-b * bath_hamiltonian.toarray())
     thermal /= np.trace(thermal)
@@ -61,6 +62,10 @@ def spin_count_distribution(bath_sites: int, nu: float, b: float,
     identity = sparse.eye(dimension, format="csr", dtype=complex)
     n0 = number[0]
     hamiltonian += detuning * n0
+    terminal_exchange = minus[0].getH() @ minus[1]
+    hamiltonian += (1.0 - exchange_strength) * (
+        terminal_exchange + terminal_exchange.getH()
+    )
     # Column-major vectorization: vec(A rho B) = (B.T tensor A) vec(rho).
     no_jump = (
         -1j * (sparse.kron(identity, hamiltonian)
@@ -106,7 +111,8 @@ def spin_count_distribution(bath_sites: int, nu: float, b: float,
 
 
 def gaussian_prediction(bath_sites: int, nu: float, b: float,
-                        kappa: float, tau: float, detuning: float):
+                        kappa: float, tau: float, detuning: float,
+                        exchange_strength: float = 1.0):
     h_bath = (
         nu * np.eye(bath_sites)
         - np.eye(bath_sites, k=1) - np.eye(bath_sites, k=-1)
@@ -118,6 +124,7 @@ def gaussian_prediction(bath_sites: int, nu: float, b: float,
         nu * np.eye(total_sites)
         - np.eye(total_sites, k=1) - np.eye(total_sites, k=-1)
     )
+    h_extended[0, 1] = h_extended[1, 0] = -exchange_strength
     generator = -1j * h_extended
     generator[0, 0] -= kappa / 2 + 1j * detuning
     propagator = expm(tau * generator)
@@ -135,11 +142,14 @@ def gaussian_prediction(bath_sites: int, nu: float, b: float,
 
 
 def verify_case(bath_sites: int, nu: float, b: float,
-                kappa: float, tau: float, detuning: float = 0.0) -> dict:
+                kappa: float, tau: float, detuning: float = 0.0,
+                exchange_strength: float = 1.0) -> dict:
     actual, diagnostics = spin_count_distribution(
-        bath_sites, nu, b, kappa, tau, detuning
+        bath_sites, nu, b, kappa, tau, detuning, exchange_strength
     )
-    predicted, q = gaussian_prediction(bath_sites, nu, b, kappa, tau, detuning)
+    predicted, q = gaussian_prediction(
+        bath_sites, nu, b, kappa, tau, detuning, exchange_strength
+    )
     count = np.arange(bath_sites + 1)
     mean = float(count @ actual)
     variance = float((count - mean)**2 @ actual)

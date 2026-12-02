@@ -1,6 +1,6 @@
 # A counted boundary sensor attains the locality rate
 
-One detuned sensor spin coupled to the bath endpoint and reset at the fixed rate $`J/(2\hbar)`$ attains worst-case squared log-temperature error of order $`(1+Jt/\hbar)^{-1}`$. The initially thermal bath is prepared once. Sections 2–4 derive the physical count law, prove a nonzero long-time thermal response, and construct the global estimator. The [model and theorem](model_and_results.md) specify the controls. The [locality converse](locality_converse.md) bounds the complete record of every thermometer at the same contact.
+One detuned sensor spin coupled to the bath endpoint and reset at the fixed rate $`J/(2\hbar)`$ attains worst-case squared log-temperature error of order $`(1+Jt/\hbar)^{-1}`$. The initially thermal bath is prepared once. Sections 2–4 derive the physical count law, prove a nonzero long-time thermal response, and construct the global estimator. The [cold-octave construction](cold_counted_sensor.md) uses the same count law with a temperature-scale resonance and reset rate. The [model and theorem](model_and_results.md) specify the controls. The [locality converse](locality_converse.md) bounds the complete record of every thermometer at the same contact.
 
 The bath is a semi-infinite XX chain with any fixed known field $`\nu\in\mathbb R`$. The inverse temperature $`b=\beta J`$ lies in a known compact interval $`B=[b_-,b_+]\subset(0,\infty)`$. Constants below depend on the interval and known model parameters.
 
