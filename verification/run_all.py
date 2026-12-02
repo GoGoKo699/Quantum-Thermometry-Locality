@@ -18,7 +18,11 @@ def main():
     )
     arguments = parser.parse_args()
     directory = Path(__file__).resolve().parent
-    for name in ("relative_entropy", "counting", "extraction", "detuned_response", "low_temperature"):
+    checks = (
+        "relative_entropy", "counting", "extraction", "detuned_response",
+        "low_temperature", "cold_counted_sensor",
+    )
+    for name in checks:
         command = [sys.executable, str(directory / f"check_{name}.py")]
         if arguments.output_dir:
             command += ["--output", str(arguments.output_dir / f"{name}.json")]

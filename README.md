@@ -24,7 +24,7 @@ For a fixed gapless field in the interior of the XX band, take the dimensionless
 \qquad \tau=Jt/\hbar.
 ```
 
-At one fixed contact, a fixed relative precision takes time of order $`\hbar/(k_{\mathrm B}T)`$. The converse covers every allowed adaptive experiment. A finite auxiliary spin chain attains the rate by collecting energy-selective wave packets through that contact from the same bath preparation. The chain length grows with the allotted time.
+At one fixed contact, a fixed relative precision takes time of order $`\hbar/(k_{\mathrm B}T)`$. The converse covers every allowed adaptive experiment. A [single counted boundary spin](science/cold_counted_sensor.md) attains the rate by tuning its resonance and reset rate to the thermal scale and retaining the cumulative count from one bath preparation. A coherent lead with terminal mode readout gives a second construction.
 
 ## What establishes the law
 
@@ -32,6 +32,7 @@ At one fixed contact, a fixed relative precision takes time of order $`\hbar/(k_
 |---|---|---|
 | Complete-output converse | Even the full adaptive record and final quantum memory cannot distinguish nearby temperatures faster than information propagates from the initially thermal bath. | [Locality and statistical distinguishability](science/locality_converse.md) |
 | Attaining fixed-contact sensor | One detuned boundary spin with fixed exchange and counted vacuum reset reaches squared error of order $`(1+Jt/\hbar)^{-1}`$, without re-preparing the bath. | [Counted boundary sensor](science/counted_sensor.md) |
+| Cold-octave receiver | With an octave-calibrated exchange, detuning, and vacuum reset rate, one sensor spin attains the uniform cold-octave time law. | [Low-temperature counted spin](science/cold_counted_sensor.md) |
 | Spatial access | An energy measurement of the initial contacted block gives squared error of order $`r^{-1}`$. Choosing the better spatial or temporal protocol attains the joint law. | [Construction and estimator](science/counted_sensor.md#5-spatial-access-and-the-joint-law) |
 | Resource consequence | Increasing apparatus size alone cannot produce an unbounded precision gain at fixed contact and elapsed time in this microscopic model. | [Physical consequences](science/physical_consequences.md) |
 
@@ -47,6 +48,7 @@ Start with the [model and exact statements](science/model_and_results.md). The [
 |---|---|
 | What is estimated, and which resources are available? | [Model and results](science/model_and_results.md) |
 | How do the space and time budgets scale as the bath gets colder? | [Uniform low-temperature law](science/low_temperature.md) |
+| How does one spin resolve the thermal window over time? | [Counted-spin cold-octave proof](science/cold_counted_sensor.md) |
 | Why do strong control and large quantum memory not enter the lower-bound constant? | [Boundary compression and locality](science/locality_converse.md) |
 | Why does the count formula describe a spin detector? | [Exact counted-spin experiment](science/counted_sensor.md#2-the-actual-spin-count-has-a-determinant-law) |
 | How does a detuned sensor acquire temperature information at zero field? | [Thermal response](science/counted_sensor.md#3-linear-extraction-from-the-initially-thermal-half-chain) |
@@ -71,13 +73,13 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The checks compare the spin counting model with its one-particle formulas and test the reduced-state entropy estimates, packet transport, occupation slopes and count variance. The analytic proofs give the all-budget guarantees.
+The checks compare the spin counting model with its one-particle formulas and test the reduced-state entropy estimates, packet transport, the scaled single-spin response, occupation slopes and count variance. The analytic proofs give the all-budget guarantees.
 
 ## Scope
 
-Both theorems concern the initial temperature of a known, one-dimensional, finite-bandwidth bath with fixed spatial access. The initial apparatus is independent of the bath and of its temperature. The fixed-interval sensor uses an ideal counted vacuum reset channel. The low-temperature temporal receiver uses a finite vacuum lead and an ideal terminal mode readout.
+Both theorems concern the initial temperature of a known, one-dimensional, finite-bandwidth bath with fixed spatial access. The initial apparatus is independent of the bath and of its temperature. Both single-spin receivers use an ideal counted vacuum reset channel. The cold-octave receiver uses calibrated parameters determined by the known field and octave. The coherent alternative uses a finite vacuum lead and ideal terminal mode readout.
 
-The bath is infinite for the all-time attainment statements. A finite bath has a finite initial information supply. The uniform low-temperature law concerns a fixed interior gapless field. The band edges and attainment with a fixed-size detector are open in this limit.
+The bath is infinite for the all-time attainment statements. A finite bath has a finite initial information supply. The uniform low-temperature law concerns a fixed interior gapless field. The band edges, detector imperfections, and exact minimax coefficients remain open.
 
 ## Purpose and contact
 

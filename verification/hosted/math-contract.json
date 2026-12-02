@@ -152,6 +152,36 @@
       "expected_text": "|∂bEbNτ|≥mτ"
     },
     {
+      "path": "science/cold_counted_sensor.md",
+      "index": 7,
+      "source_sha256": "e959c684fa6f76dba394a5b58cca13b607de4f4f584069e64ac2558df4d09a24",
+      "expected_text": "supb∈[B,2B]Eb[(logb^−logb)2]≤Cmin{1,B1+τ}."
+    },
+    {
+      "path": "science/cold_counted_sensor.md",
+      "index": 12,
+      "source_sha256": "092e1aaefeb308f39500a6c527d6cb4c578a5046ebf863213d8a4c4bb3f6e8a9",
+      "expected_text": "λ=B−1,ην=14−ν2,εν=1+ηνν2,g2=λην,κ=λ,ε=λεν."
+    },
+    {
+      "path": "science/cold_counted_sensor.md",
+      "index": 36,
+      "source_sha256": "d24d822a61d947e822de33a7ebab815cfd5650531c57dd96ef2e284a64d6f7ca",
+      "expected_text": "Fλ(p)=−ip−εν−ηνmν(λp−i0)−i/2."
+    },
+    {
+      "path": "science/cold_counted_sensor.md",
+      "index": 75,
+      "source_sha256": "07ef0443d3ec0531dd087bc42d10fed7060ef36c42e52d42a04818b34cafdb50",
+      "expected_text": "I∞(θ)=12π∫Rqθ(p)1+(p−1)2dp."
+    },
+    {
+      "path": "science/cold_counted_sensor.md",
+      "index": 94,
+      "source_sha256": "7f568115ff8710e373192d91fd2699865562d6ce72d94606084a13cbc0880f94",
+      "expected_text": "−∂logbμτ(b)≥cντB,Varb(Nτ)≤τB."
+    },
+    {
       "path": "science/counted_sensor.md",
       "index": 8,
       "source_sha256": "808b7a4127be083b8970f89ee1486d13635a292c20966aaf0144de924daf19cd",

@@ -20,7 +20,9 @@ Canonical entrypoints:
   calibrated inverse-count estimator, and initial block-energy measurement.
 - science/low_temperature.md: the uniform low-temperature minimax theorem, the
   thermal-bandwidth relative-entropy estimate, and matching spatial and temporal
-  occupation measurements.
+  packet measurements.
+- science/cold_counted_sensor.md: octave-calibrated one-spin receiver, exact
+  finite-band response on the thermal time scale, and cumulative-count estimator.
 - science/physical_consequences.md: information supply, apparatus size, controlled
   Markov comparison, and consequences of changing the resource model.
 - references/RELATED_WORK.md: primary-source comparison, inherited ingredients,
@@ -30,6 +32,8 @@ Canonical entrypoints:
 - verification/run_all.py: focused verification entrypoint.
 - verification/check_low_temperature.py: finite checks of energy-selected
   packets, their propagation into the lead, and occupation response.
+- verification/check_cold_counted_sensor.py: independent small-spin count PMFs,
+  time-domain response of a larger finite chain, and scaled continuum slopes.
 - verification/hosted/README.md: read-only actual GitHub math capture, source
   comparison, text contracts, screenshots and the limits of renderer checks.
 
@@ -69,17 +73,17 @@ Preserve these distinctions when explaining or editing:
 - Strong controls inside the contacted block do not increase the norm of the
   bath bond outside it.
 - The fixed-interval counted sensor uses a known detuning and a
-  temperature-independent counted vacuum reset. The low-temperature temporal
-  receiver uses one bath contact and an initially empty auxiliary XX lead with
-  order tau auxiliary spins. Both use one initial thermal bath preparation.
+  temperature-independent counted vacuum reset. The cold-octave counted spin
+  tunes its exchange, energy and reset rate using the known interval and field.
+  The coherent temporal alternative uses one contact and order tau auxiliary
+  spins. Each receiver uses one initial thermal bath preparation.
 - Generalized-binomial count statistics do not make jump times independent.
 - Each upper bound selects a spatial or temporal measurement according to
   the larger available resource. The variance of the total mode count
   includes correlations.
 - At zero field the undetuned sensor's mean count is temperature-independent.
   The uniform low-temperature law applies to an interior band crossing. The
-  band edges and low-temperature attainment with a fixed-size detector remain
-  open in this account.
+  band edges and finite-cadence performance remain open in this account.
 - The asymptotic exponent, locality bounds and counting formalism have prior
   literature. Read the attribution before making an originality claim.
 - Finite numerical checks support implementations. Analytical proofs establish

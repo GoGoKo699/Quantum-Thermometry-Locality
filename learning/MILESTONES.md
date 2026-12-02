@@ -362,25 +362,25 @@ The converse starts at the controlled boundary and reaches a statement about eve
 
 **Central question.** How can the count produce a global error bound without local unbiasedness or asymptotic normality?
 
-**Understanding target.** Use the detuned susceptibility to bound the magnitude of the calibrated mean slope, and the count law to bound its variance by $`\kappa\tau`$. Explain clipping to the mean range and inversion for both slope signs, including counts outside that range. Combine the resulting error bound with a midpoint estimate at short times, then convert to squared log-temperature loss on the fixed interval. Apply the same method to the low-temperature receiver's total mode count, whose mean slope in log temperature is proportional to its number of modes and whose variance scales at most linearly in that number.
+**Understanding target.** Use the detuned susceptibility to bound the magnitude of the calibrated mean slope, and the count law to bound its variance by $`\kappa\tau`$. Explain clipping to the mean range and inversion for both slope signs, including counts outside that range. Combine the resulting error bound with a midpoint estimate at short times, then convert to squared log-temperature loss on the fixed interval. Apply the same method to the low-temperature receiver's total mode count, whose mean slope in log temperature is proportional to its number of modes and whose variance scales at most linearly in that number. For the cold counted spin, identify how the time divided by the octave scale takes the role of the mode count in the slope and variance bounds.
 
 **Dependencies and story role.** M05, M13, M22, M23, M24. Complete the temporal attaining construction with an estimator defined for every outcome.
 
 **Conceptual connection.** Linear signal response and at-most-linear noise give a uniform inverse-time risk once the nonlinear inverse is controlled globally.
 
-**Sources.** Anchor: WM §2.2, p. 54, as the local-estimation comparison, and §4.2, p. 149. Science: [global count estimator](../science/counted_sensor.md#4-a-global-estimator-including-biased-outcomes); [loss-coordinate comparison](../science/model_and_results.md#loss-units-and-minimax-risk). See the [mode-count estimator](../science/low_temperature.md#attaining-receiver).
+**Sources.** Anchor: WM §2.2, p. 54, as the local-estimation comparison, and §4.2, p. 149. Science: [global count estimator](../science/counted_sensor.md#4-a-global-estimator-including-biased-outcomes); [loss-coordinate comparison](../science/model_and_results.md#loss-units-and-minimax-risk). See the [mode-count estimator](../science/low_temperature.md#attaining-receiver) and [cold spin estimator](../science/cold_counted_sensor.md#count-sensitivity-and-estimation).
 
 ### M26. Join spatial access and elapsed time
 
 **Central question.** How do spatial access and elapsed time give matching precision laws for a fixed interval and for a cooling bath?
 
-**Understanding target.** Explain the initial block-energy measurement using the true marginal covariance. Identify the bulk energy susceptibility, which has the same sign for both energy signs, and the bounded correction from the cut bond. The slope has magnitude at least proportional to $`r`$ for large $`r`$, and the variance is bounded by a constant times $`r`$. Choose the instantaneous block experiment when $`r\ge\tau`$ and the counted-sensor construction otherwise, then combine with the converse. For the cooling bath, explain how disjoint energy-selected packets resolve the thermal window, either inside the contact region or after propagating through one bond into a finite empty lead. Compare the two mode counts, of orders $`r/B`$ and $`\tau/B`$ in their respective large-resource regimes.
+**Understanding target.** Explain the initial block-energy measurement using the true marginal covariance. Identify the bulk energy susceptibility, which has the same sign for both energy signs, and the bounded correction from the cut bond. The slope has magnitude at least proportional to $`r`$ for large $`r`$, and the variance is bounded by a constant times $`r`$. Choose the instantaneous block experiment when $`r\ge\tau`$ and the counted-sensor construction otherwise, then combine with the converse. For the cooling bath, explain how disjoint energy-selected packets resolve the thermal window, either inside the contact region or after propagating through one bond into a finite empty lead. Identify a second temporal route using the calibrated one-spin resonance and a running count. Compare the two mode counts, of orders $`r/B`$ and $`\tau/B`$ in their respective large-resource regimes.
 
 **Dependencies and story role.** M04, M13, M14, M20, M25. Join the two proof branches into the exact minimax order for every $`r\ge1`$ and $`\tau\ge0`$.
 
 **Conceptual connection.** Initially accessible thermal volume and elapsed propagation time supply alternative routes to the same order; auxiliary probe number changes neither charged quantity.
 
-**Sources.** Anchor: WM §§1.4 and 2.7, pp. 32 and 85. Science: [spatial access and the joint law](../science/counted_sensor.md#5-spatial-access-and-the-joint-law); [canonical matching theorem](../science/model_and_results.md#theorem-optimal-contact-and-time-scaling). See the [wave-packet constructions](../science/low_temperature.md#attaining-receiver).
+**Sources.** Anchor: WM §§1.4 and 2.7, pp. 32 and 85. Science: [spatial access and the joint law](../science/counted_sensor.md#5-spatial-access-and-the-joint-law); [canonical matching theorem](../science/model_and_results.md#theorem-optimal-contact-and-time-scaling). See the [wave-packet constructions](../science/low_temperature.md#attaining-receiver) and [detector settings](../science/cold_counted_sensor.md#result-and-detector-settings).
 
 ### M27. Construct the collective Markov comparison record
 
@@ -410,11 +410,11 @@ The converse starts at the controlled boundary and reaches a statement about eve
 
 **Central question.** What is established, what is inherited, and which changes would require a new theorem?
 
-**Understanding target.** State the roles of the fixed known field, fixed compact interval, one initially thermal half-chain, fixed contacts, and bounded outgoing bonds. Explain how an unknown field, moving contact, fresh thermal input, temperature-bearing actuator, or unbounded local bosonic degree of freedom changes the model. Identify which parts of the complete-experiment result use established locality, Gaussian, counting, and statistical methods. For the uniform low-temperature law, state the additional interior band crossing and the known interval $`b\in[B,2B]`$. Record the auxiliary lead size as a resource of the temporal construction.
+**Understanding target.** State the roles of the fixed known field, fixed compact interval, one initially thermal half-chain, fixed contacts, and bounded outgoing bonds. Explain how an unknown field, moving contact, fresh thermal input, temperature-bearing actuator, or unbounded local bosonic degree of freedom changes the model. Identify which parts of the complete-experiment result use established locality, Gaussian, counting, and statistical methods. For the uniform low-temperature law, state the additional interior band crossing and the known interval $`b\in[B,2B]`$. Account for the size and terminal readout of the auxiliary lead, or the known-octave calibration and ideal reset of the one-spin receiver.
 
 **Dependencies and story role.** M05, M14, M24, M26, M28. Delimit the interpretation before the final synthesis.
 
-**Conceptual connection.** Finite calculations check packet transport and count response. The analytic arguments establish the uniform rate on the stated interior band. The band edges and the resources needed for fixed-size attainment remain separate questions.
+**Conceptual connection.** Finite calculations check packet transport and count response. The analytic arguments establish the uniform rate on the stated interior band. The band edges, detector cadence, and imperfect reset remain separate questions.
 
 **Sources.** Anchor: WM §§2.2 and 3.2, pp. 54 and 99, for estimation and approximation distinctions. Science: [theorem scope](../science/model_and_results.md#scope-of-the-theorem); [changed resources](../science/physical_consequences.md#which-resources-would-change-the-conclusion); [verification limits](../science/counted_sensor.md#6-what-the-verification-does-and-does-not-establish); [attribution and contribution](../references/RELATED_WORK.md#mathematical-and-physical-contribution). See the [uniform-law assumptions](../science/low_temperature.md#uniform-minimax-law).
 
@@ -422,7 +422,7 @@ The converse starts at the controlled boundary and reaches a statement about eve
 
 **Central question.** How do $`r+Jt/\hbar`$ and the thermal energy window control optimal thermometric precision?
 
-**Understanding target.** Explain how bounded links limit which initially thermal region can influence every accessible record, and how that region's distinguishability bounds estimation. Explain why the detuned counted sensor and initial block-energy readout attain the resulting order, including at zero field. Interpret the mean squared log-temperature law and its square root. Compare the fixed-interval law with $`\Theta_\nu(\min\{1,B/(r+\tau)\})`$. Explain how both low-temperature bounds depend on the width of the thermal energy window, and recover the time scale $`\hbar/(k_BT)`$ at a fixed contact.
+**Understanding target.** Explain how bounded links limit which initially thermal region can influence every accessible record, and how that region's distinguishability bounds estimation. Explain why the detuned counted sensor and initial block-energy readout attain the resulting order, including at zero field. Interpret the mean squared log-temperature law and its square root. Compare the fixed-interval law with $`\Theta_\nu(\min\{1,B/(r+\tau)\})`$. Explain how both low-temperature bounds depend on the width of the thermal energy window, relate it to the one-spin linewidth, and recover the time scale $`\hbar/(k_BT)`$ at a fixed contact.
 
 **Dependencies and story role.** M14, M20, M26, M28, M29. Complete the narrative by joining mechanisms, global statistics, and physical implications.
 
