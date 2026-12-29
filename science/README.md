@@ -12,13 +12,15 @@ The central resource is access to temperature information already present in a b
 
 6. **[One counted spin at low temperature](cold_counted_sensor.md).** Tune one detector to the thermal energy window, derive its finite-time count response, and attain the same temporal rate using constant coherent memory.
 
+7. **[Quadratic band edges](band_edge.md).** Compare the shorter thermal wavelength to the slower velocity. The [purified-state converse](edge_converse.md) removes inaccessible distant contributions using [propagation estimates](edge_kernels.md). The coherent receiver counts modes in a spatial block or a lead.
+
 ## Proof dependencies and attribution
 
 The converse and the construction share the [model](model_and_results.md) but have separate mathematical mechanisms. The converse uses finite-range locality, matrix relative entropy, and binary decision theory. The construction uses the XX-chain one-particle representation, exact loss counting, a boundary resolvent, and a monotone inverse estimator.
 
 The [related-work account](../references/RELATED_WORK.md) identifies imported ingredients and the closest thermometry models. Primary source identities are collected in the [bibliography](../references/references.bib). The [verification guide](../verification/README.md) describes the finite calculations and their limits.
 
-For a quick result-first route, read the model, then the physical consequences. For the joint low-temperature limit, start with the low-temperature theorem and use the locality converse for the complete-record truncation.
+For a quick result-first route, read the model, then the physical consequences. For the joint low-temperature limit, choose the theorem for the specified field. The interior proof uses complete-record truncation. At an edge, the maximal propagation speed alone would overestimate the information supply.
 
 ## Learning route
 

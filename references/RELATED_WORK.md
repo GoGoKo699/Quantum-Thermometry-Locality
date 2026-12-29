@@ -50,6 +50,12 @@ The [low-temperature theorem](../science/low_temperature.md) moves the known inv
 | [Sekatski and Perarnau-Llobet, 2022](https://doi.org/10.22331/q-2022-12-07-869), §§2–4 | All-control bounds quantify the elapsed-time cost within a Markovian thermometry model, including low-temperature cases. The microscopic converse here instead uses the thermal spectral measure of an actual bath marginal and locality of the full controlled experiment. |
 | [Pendry, 1983](https://doi.org/10.1088/0305-4470/16/10/012) and [Blencowe and Vitelli, 2000](https://doi.org/10.1103/PhysRevA.62.052104) | One-dimensional thermal and entropy transport supplies the phase-space interpretation of the throughput of a thermal energy band. The finite-packet construction and complete-output testing bound connect this scale to global temperature estimation with a single bath preparation. |
 
+## At the quadratic edge
+
+[De Pasquale and coauthors](https://arxiv.org/abs/1504.07787) use purification and fidelity to analyze local equilibrium sensitivity. The [edge converse](../science/edge_converse.md) also exploits freedom on inaccessible degrees of freedom. Here the inaccessible rotation must remain outside a **controlled** experiment at its final time. A cutoff on a freely propagated rotation achieves this with a bounded commutator cost. The momentum-resolved [kernel estimates](../science/edge_kernels.md) keep that cost uniform in duration, control strength and apparatus size.
+
+The one-dimensional transport argument behind the work of Pendry and of Blencowe and Vitelli explains why increased density of states can cancel decreased group velocity. Static susceptibility or a stationary current alone does not bound the complete record of an invasive finite-time protocol. The [matching construction](../science/band_edge.md) counts finite wave packets with the original bath covariance. The temporal scale agrees with the interior law even though the spatial power changes. A memory-efficient counted spin at the edge would require an additional argument.
+
 ## Mathematical and physical contribution
 
 The result combines two statements that must hold in the same model. First, every allowed experiment receives only the distinguishability contained in an initial region of size proportional to $`r+\tau`$, up to a controlled truncation error. Second, a fixed local sensor can continuously convert enough of that distinguishability into an observed count without replacing the thermal bath. The matching bounds identify the optimal global scaling.

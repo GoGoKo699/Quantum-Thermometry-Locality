@@ -20,7 +20,7 @@ def main():
     directory = Path(__file__).resolve().parent
     checks = (
         "relative_entropy", "counting", "extraction", "detuned_response",
-        "low_temperature", "cold_counted_sensor",
+        "low_temperature", "cold_counted_sensor", "band_edge",
     )
     for name in checks:
         command = [sys.executable, str(directory / f"check_{name}.py")]

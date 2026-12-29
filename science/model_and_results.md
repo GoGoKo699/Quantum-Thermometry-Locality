@@ -11,6 +11,8 @@ Here $`\mathcal R`$ is the worst-case mean squared error in **logarithmic temper
 
 The separate [low-temperature theorem](low_temperature.md#uniform-minimax-law) gives the joint temperature, contact and time dependence for a fixed interior gapless field and a known inverse-temperature octave that moves towards zero physical temperature. At one contact a [single counted spin](cold_counted_sensor.md) attains this uniform rate using octave-calibrated detector settings.
 
+The [quadratic-edge theorem](band_edge.md#theorem) treats the same cold octave at either band edge. It uses a spatial occupation measurement or an auxiliary lead at one contact, with a separate bound for arbitrary adaptive controls.
+
 The [locality converse](locality_converse.md) proves the lower bound with explicit constants. The [counted sensor construction](counted_sensor.md) proves the matching upper bound. [Physical consequences](physical_consequences.md) discusses the meaning of the result for local sensing and reduced dynamical descriptions.
 
 ## Reservoir and temperature parameter

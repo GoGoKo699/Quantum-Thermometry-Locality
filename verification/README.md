@@ -20,6 +20,7 @@ PASS: finite_chain_extraction_and_global_estimator
 PASS: detuned_boundary_count_response
 PASS: low_temperature_packets_and_entropy
 PASS: cold_octave_counted_spin
+PASS: quadratic_band_edge
 All finite checks passed. Analytical and infinite-volume claims require the written proofs.
 ```
 
@@ -41,6 +42,7 @@ Each check can also run separately, with an optional `--output PATH` argument. T
 | [check_detuned_response.py](check_detuned_response.py) | Finite-chain susceptibility from sparse adjoint propagation versus quadrature of the half-chain spectral weight. | Tests cancellation in the undetuned half-filled count mean, its restoration by detuning, and the sign response across fields and reset rates. |
 | [check_low_temperature.py](check_low_temperature.py) | Exact finite-chain propagation, bath-mode occupations, finite-difference response, and total count moments. Direct reduced Fock-state entropy versus the spectral Bernoulli bound. | Tests energy selection, transport into one vacuum lead, monotone packet occupations, correlated count variance, and the compression bound for noncommuting covariances. |
 | [check_cold_counted_sensor.py](check_cold_counted_sensor.py) | Number-resolved spin populations compared with the determinant law at the tuned settings. Sparse propagation in longer chains compared with the scaled continuum response. | Checks the finite spin count law with weak exchange, the positive mean slope on sampled cold-octave points, and convergence of the scaled detector amplitude. |
+| [check_band_edge.py](check_band_edge.py) | Three driven physical spins and three purification spins, then independent sine-transform packet transport on longer chains. | Compares a Gibbs derivative with the purified rotation, checks the cutoff commutator and tests the two edge receiver geometries. |
 
 The entropy cases restrict a 19-site one-particle thermal covariance to two, three and four sites, then reconstruct and compare the full 4-, 8- and 16-dimensional density matrices. The test explicitly records nonzero covariance commutators and the difference from rethermalizing an isolated block.
 
@@ -53,6 +55,8 @@ The detuned response calculation uses one vacuum sensor and a bath of 245 sites 
 The low-temperature calculation tests both receivers at four field and temperature-band pairs. It uses disjoint packets of widths 64 to 192 sites, with between four and six packets in each receiver. The smallest transported bath weight was 0.99997 and the smallest selected-band weight exceeded 0.82. At the sampled inverse temperatures each packet's negative log-inverse-temperature derivative exceeded 0.18, and the largest count variance per packet was below 0.20. Three independent Fock-state calculations check the spectral bound with nonzero covariance commutators. The [uniform law and its proofs](../science/low_temperature.md) give the continuous parameter and asymptotic guarantees.
 
 The counted-spin check propagates up to 3,136 bath sites and compares their temperature slopes with quadrature of the limiting time-dependent filter. It samples three interior fields, three octave scales, and three positions in each octave. The separate small-bath calculation evolves exact number-resolved spin probabilities at the tuned settings and verifies the count variance bound. These checks illustrate the [counted-spin theorem](../science/cold_counted_sensor.md). Its proof controls the error uniformly in scaled elapsed time and temperature across the octave.
+
+The [edge calculation](../science/band_edge.md) tests octave scales 16, 64 and 144. For each scale it uses one spatial packet and one packet propagated backward from the lead. The minimum observed thermal-band weight exceeds 0.82 and the smallest sampled log slope exceeds 0.18. These finite chains and times are illustrations. The proof allows longer leads to bound reflections uniformly. A separate spin-matrix calculation with a transverse drive checks the [purification and comparison derivative](../science/edge_converse.md) by central differences and tests commutation with the terminal effect. The tolerance is 10⁻⁸. This example does not bound arbitrary control or the tail of the kernel.
 
 ## Reference results
 
