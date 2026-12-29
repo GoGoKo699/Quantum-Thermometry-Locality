@@ -37,8 +37,8 @@ A_\lambda(s)=\langle0|u_{s/\lambda}\rangle.
 ```
 
 Extend $`A_\lambda`$ by zero to negative scaled time $`s`$. The identity
-$`\frac{d}{d\tau}\|u_\tau\|^2=-\kappa|\langle0|u_\tau\rangle|^2`$
-gives $`\|A_\lambda\|_2^2\le 1`$. Define the unnormalized Fourier transform by $`F_\lambda(p)=\int_0^\infty e^{-ips}A_\lambda(s)\,ds`$ in $`L^2`$. For the original half-chain Hamiltonian $`h_B`$, write $`m_\nu(z)=\langle1|(z-h_B)^{-1}|1\rangle`$. Its endpoint density is
+$`\frac{d}{d\tau}\Vert u_\tau\Vert^2=-\kappa|\langle0|u_\tau\rangle|^2`$
+gives $`\Vert A_\lambda\Vert_2^2\le 1`$. Define the unnormalized Fourier transform by $`F_\lambda(p)=\int_0^\infty e^{-ips}A_\lambda(s)\,ds`$ in $`L^2`$. For the original half-chain Hamiltonian $`h_B`$, write $`m_\nu(z)=\langle1|(z-h_B)^{-1}|1\rangle`$. Its endpoint density is
 
 ```math
 w_\nu(E)=\frac{\sqrt{4-(E-\nu)^2}}{2\pi}
@@ -60,7 +60,7 @@ At $`E=0`$, the real self-energy cancels the field-dependent part of $`\varepsil
 |m_\nu(\lambda p-i0)-m_\nu(0-i0)|
 \le C_\nu\min\{\lambda|p|,1\},
 \qquad
-\|F_\lambda-F_0\|_2\le C_\nu\lambda.
+\Vert F_\lambda-F_0\Vert_2\le C_\nu\lambda.
 ```
 
 For the second inequality, subtract the reciprocal denominators, divide by their product, and use square integrability of $`|p|/(1+|p|)^2`$. Here $`F_0`$ is the transform of $`A_0(s)=e^{(i-1)s}`$ for $`s\ge0`$. If $`F_{\lambda,s}`$ denotes the transform of the amplitude truncated to $`[0,s]`$, Plancherel gives the same order of error between $`F_{\lambda,s}`$ and $`F_{0,s}`$, uniformly over all $`s\ge0`$.

@@ -36,17 +36,17 @@ g_b(E)&=\frac{bE}{4\cosh(bE/2)} .
 \end{aligned}
 ```
 
-We need two different estimates. With $`\|\cdot\|_1`$ and $`\|\cdot\|_2`$ on matrices denoting nuclear and Hilbert–Schmidt norms,
+We need two different estimates. With $`\Vert\cdot\Vert_1`$ and $`\Vert\cdot\Vert_2`$ on matrices denoting nuclear and Hilbert–Schmidt norms,
 
 ```math
 \begin{aligned}
-\|K(F)\|_{\rm op}&\le\|F\|_1,\\
-\|(K(F)-\langle K(F)\rangle)\Psi_b\|
-&\le\sqrt2\,\|F\|_2 .
+\Vert K(F)\Vert_{\rm op}&\le\Vert F\Vert_1,\\
+\Vert(K(F)-\langle K(F)\rangle)\Psi_b\Vert
+&\le\sqrt2\,\Vert F\Vert_2 .
 \end{aligned}
 ```
 
-The one-particle eigenvalues come in pairs of opposite singular values, and a fermionic occupation sum cannot exceed the sum of the positive ones in absolute value. For the second bound write $`P`$ for the occupied projector and $`A`$ for the displayed block matrix. Acting on the determinant, the centered bilinear creates only mutually orthogonal single replacements of occupied orbitals by empty ones. Its squared norm is $`\|(I-P)AP\|_2^2\le\|A\|_2^2`$.
+The one-particle eigenvalues come in pairs of opposite singular values, and a fermionic occupation sum cannot exceed the sum of the positive ones in absolute value. For the second bound write $`P`$ for the occupied projector and $`A`$ for the displayed block matrix. Acting on the determinant, the centered bilinear creates only mutually orthogonal single replacements of occupied orbitals by empty ones. Its squared norm is $`\Vert(I-P)AP\Vert_2^2\le\Vert A\Vert_2^2`$.
 
 ## Separate near and far columns
 
@@ -59,13 +59,13 @@ D_j=\left\lceil A_0(1+j)L(1+T_0)\right\rceil,
 with a sufficiently large numerical $`A_0`$. Split the **extra** columns of $`G_j`$ into $`H_j`$ on $`y\le r+D_j`$ and $`F_j`$ on the rest, padding by zeros. The column estimate in the [kernel proof](edge_kernels.md) gives
 
 ```math
-\|H_j\|_2^2\le a_j^2(r+D_j)/L .
+\Vert H_j\Vert_2^2\le a_j^2(r+D_j)/L .
 ```
 
 Let $`O`$ be any effect on the complete accessible output and $`O_0=U_\tau^\dagger O U_\tau`$. The derivative of its probability is the expectation of $`i[K(g_b(h)),O_0]`$. For each near term, subtract its scalar mean and use Cauchy–Schwarz. The total absolute contribution is at most
 
 ```math
-2\sqrt2\sum_j\|H_j\|_2 \le C\sqrt Q .
+2\sqrt2\sum_j\Vert H_j\Vert_2 \le C\sqrt Q .
 ```
 
 This uses only an initial-state variance. It makes no restriction on how the controller redistributes those excitations.
@@ -91,9 +91,9 @@ This is where the support restriction enters. The free propagator describes the 
 
 ```math
 \begin{aligned}
-\|K(F)-A_\tau\|_{\rm op}
-&\le\|(I-\chi)F\|_1\\
-&\quad+\int_0^\tau\|[h,\chi]P_t\|_1\,dt .
+\Vert K(F)-A_\tau\Vert_{\rm op}
+&\le\Vert(I-\chi)F\Vert_1\\
+&\quad+\int_0^\tau\Vert[h,\chi]P_t\Vert_1\,dt .
 \end{aligned}
 ```
 
@@ -101,8 +101,8 @@ The [propagation and row estimates](edge_kernels.md#trace-norm-estimates) prove,
 
 ```math
 \begin{aligned}
-\|(I-\chi)F\|_1 &\le a_j,\\
-\|[h,\chi]P_t\|_1&\le a_j L^{-2}(1+T_0)^{-2}.
+\Vert(I-\chi)F\Vert_1 &\le a_j,\\
+\Vert[h,\chi]P_t\Vert_1&\le a_j L^{-2}(1+T_0)^{-2}.
 \end{aligned}
 ```
 

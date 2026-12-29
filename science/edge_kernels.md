@@ -76,8 +76,8 @@ Thus the commutator matrix has entries bounded by $`a_j L^{-3}W_{xy}`$ and first
 To convert these bounds to nuclear norms, take a slab of $`m\le C L`$ rows. For a matrix $`M_0`$ on those rows, let $`\nabla`$ take adjacent differences within the slab. Factoring through $`(I+L^2\nabla^\dagger\nabla)^{1/2}`$ and using the Schatten Cauchy–Schwarz inequality gives
 
 ```math
-\|M_0\|_1
-\le C\left(\|M_0\|_2^2+L^2\|\nabla M_0\|_2^2\right)^{1/2}.
+\Vert M_0\Vert_1
+\le C\left(\Vert M_0\Vert_2^2+L^2\Vert\nabla M_0\Vert_2^2\right)^{1/2}.
 ```
 
 Indeed the squared Hilbert–Schmidt norm of the inverse factor equals the sum of $`(1+4L^2\sin^2(\pi l/(2m)))^{-1}`$ for $`0\le l\lt m`$, by the cosine eigenbasis of the path Laplacian. The sum is bounded by a constant times $`\sum_{l\ge0}(1+l^2)^{-1}`$. The differences impose no conditions across slab boundaries.
@@ -92,10 +92,10 @@ At row distance at least $`D`$ from the far columns, their summed squared weight
 On the commutator slab, $`D/L\ge c(1+T_0)`$. Combining the row count, column sum and slab inequality proves
 
 ```math
-\|[h,\chi]P_t\|_1
+\Vert[h,\chi]P_t\Vert_1
 \le a_j L^{-2}(1+T_0)^{-2}.
 ```
 
-For the initial matrix $`(I-\chi)F_j`$, the corresponding entry and first-difference bounds are $`a_j L^{-1} W_{xy}`$ and $`a_j L^{-2} W_{xy}`$. Divide its support into slabs of width $`\lceil L\rceil`$ working leftward from the transition, with the final slab possibly shorter. On slab number $`l`$ starting at zero, $`D/L\ge c(1+T_0+l)`$. Its nuclear norm is at most $`a_j(1+T_0+l)^{-2}`$. Sum the padded slab matrices by the triangle inequality to get $`\|(I-\chi)F_j\|_1\le C a_j`$, independent of the footprint.
+For the initial matrix $`(I-\chi)F_j`$, the corresponding entry and first-difference bounds are $`a_j L^{-1} W_{xy}`$ and $`a_j L^{-2} W_{xy}`$. Divide its support into slabs of width $`\lceil L\rceil`$ working leftward from the transition, with the final slab possibly shorter. On slab number $`l`$ starting at zero, $`D/L\ge c(1+T_0+l)`$. Its nuclear norm is at most $`a_j(1+T_0+l)^{-2}`$. Sum the padded slab matrices by the triangle inequality to get $`\Vert(I-\chi)F_j\Vert_1\le C a_j`$, independent of the footprint.
 
 These two bounds complete the [distant derivative cancellation](edge_converse.md#cancel-the-distant-derivative).

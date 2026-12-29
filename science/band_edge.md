@@ -37,13 +37,13 @@ On the full line let $`E(k)=2-2\cos k`$ and $`v(k)=2\sin k`$. Choose the negativ
 and set it to zero elsewhere. The zero-padded envelope has first-difference norm $`2\sin(\pi/(2(m+1)))`$. With normalized Fourier measure this gives
 
 ```math
-\|(e^{i(k-k_*)}-1)\widehat\psi\|_2\le \pi/(m+1).
+\Vert(e^{i(k-k_*)}-1)\widehat\psi\Vert_2\le \pi/(m+1).
 ```
 
 For a small absolute $`c_0>0`$, circular distance $`|k-k_*|\le c_0/L`$ implies $`E(k)\in\mathcal I_B=[1/(2B),3/(2B)]`$. Indeed $`|E(k)-E(k_*)|\le |v_*||k-k_*|+|k-k_*|^2`$. The off-band norm is consequently at most $`C/K`$, using $`|e^{i\theta}-1|\ge2|\theta|/\pi`$ for principal angles. Also
 
 ```math
-\|(v-v_*)\widehat\psi\|_2\le 2\pi/(m+1).
+\Vert(v-v_*)\widehat\psi\Vert_2\le 2\pi/(m+1).
 ```
 
 Localizing **momentum** avoids a boundary error. Applying the discrete Laplacian directly to the zero-padded packet produces endpoint amplitudes of order $`m^{-3/2}`$, larger than the desired energy resolution of order $`L^{-2}`$ at fixed $`K`$.
@@ -57,18 +57,18 @@ Attach a vacuum lead with the same field and hopping on sites $`0,-1,\ldots`$ by
 Let $`h`$ be the full-line one-particle Hamiltonian, $`X`$ position and $`\phi=e^{ih\tau}\psi`$ the backward packet. Differentiating in Fourier coordinates as for the [interior receiver](low_temperature.md#one-site-temporal-readout) yields
 
 ```math
-\|(X-x+\tau v_*)\phi\|
+\Vert(X-x+\tau v_*)\phi\Vert
 \le m+2\pi\tau/(m+1).
 ```
 
 The backward center is at least $`|v_*|\tau/2`$ inside the bath. With $`q`$ the restriction of $`\phi`$ to positive sites, zero-extended,
 
 ```math
-\|\phi-q\|
+\Vert\phi-q\Vert
 \le C\left(\frac{K L^2}{\tau}+\frac1K\right).
 ```
 
-Full-line energy concentration is unchanged by evolution. The off-band norm of $`Uq`$ is at most $`\sqrt2(C/K+\|\phi-q\|)`$. This step uses the spectral measure of the original bath in which the unknown temperature resides.
+Full-line energy concentration is unchanged by evolution. The off-band norm of $`Uq`$ is at most $`\sqrt2(C/K+\Vert\phi-q\Vert)`$. This step uses the spectral measure of the original bath in which the unknown temperature resides.
 
 Cut the lead at least $`16e\tau`$ hopping steps beyond every measured packet. The [hopping series bound](low_temperature.md#one-site-temporal-readout) changes each backward packet by exponentially little in norm. A lead of order $`\tau`$ spins suffices. Choose $`K`$, then $`C_0`$ and the lower cutoff for $`B`$ large enough that each actual bath component has squared projection on $`\mathcal I_B`$ at least one half. The same choice works for spatial packets. These estimates apply to orthogonal **output** modes. Their backward restrictions need not be orthogonal.
 
