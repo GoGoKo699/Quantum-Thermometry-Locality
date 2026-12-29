@@ -3,7 +3,8 @@
 This repository establishes an attained global estimation law for the initial
 temperature of a semi-infinite XX spin bath under fixed local access, for every
 fixed known field, including zero field. A uniform low-temperature theorem
-also covers each fixed field with an interior band crossing. The scientific
+covers each fixed field with an interior band crossing. A separate theorem
+covers both exact quadratic edges. The scientific
 account is organized by topic under science/.
 
 Canonical entrypoints:
@@ -21,7 +22,11 @@ Canonical entrypoints:
 - science/low_temperature.md: the uniform low-temperature minimax theorem, the
   thermal-bandwidth relative-entropy estimate, and matching spatial and temporal
   packet measurements.
-- science/cold_counted_sensor.md: octave-calibrated one-spin receiver, exact
+- science/band_edge.md: sharp joint space and time law at either edge,
+  energy-selective spatial packets and a one-contact lead.
+- science/edge_converse.md and science/edge_kernels.md: purification, removal
+  of distant temperature derivatives, and uniform slow-wave kernel bounds.
+- science/cold_counted_sensor.md: interior octave-calibrated one-spin receiver, exact
   finite-band response on the thermal time scale, and cumulative-count estimator.
 - science/physical_consequences.md: information supply, apparatus size, controlled
   Markov comparison, and consequences of changing the resource model.
@@ -34,6 +39,8 @@ Canonical entrypoints:
   packets, their propagation into the lead, and occupation response.
 - verification/check_cold_counted_sensor.py: independent small-spin count PMFs,
   time-domain response of a larger finite chain, and scaled continuum slopes.
+- verification/check_band_edge.py: physical-spin test of purification and
+  the cutoff commutator, plus finite packet checks at the positive edge.
 - verification/hosted/README.md: read-only actual GitHub math capture, source
   comparison, text contracts, screenshots and the limits of renderer checks.
 
@@ -83,7 +90,9 @@ Preserve these distinctions when explaining or editing:
   includes correlations.
 - At zero field the undetuned sensor's mean count is temperature-independent.
   The uniform low-temperature law applies to an interior band crossing. The
-  band edges and finite-cadence performance remain open in this account.
+  separate edge law is order 1/(1 + r/sqrt(B) + tau/B) for |nu| = 2.
+  Edge attainment uses a lead (filled at the negative edge) or immediate
+  access. A counted spin at an edge and finite cadence remain open.
 - The asymptotic exponent, locality bounds and counting formalism have prior
   literature. Read the attribution before making an originality claim.
 - Finite numerical checks support implementations. Analytical proofs establish
