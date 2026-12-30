@@ -79,3 +79,7 @@ The global minimax proof uses two-point distinguishability and a clipped inverse
 ## Hosted mathematical display
 
 The separate [hosted Markdown check](hosted/README.md) compares the actual GitHub mathematics against exact commit-pinned source at wide and narrow viewport widths. It records screenshots and structural evidence for visual review. The workflow has read-only repository permissions. Its success concerns the observed rendering and is independent of the scientific checks above.
+
+## [Learning temperature with an unknown chemical potential](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.

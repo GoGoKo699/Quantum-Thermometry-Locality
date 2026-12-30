@@ -25,3 +25,7 @@ For a quick result-first route, read the model, then the physical consequences. 
 ## Learning route
 
 The [Wiseman–Milburn bridge](../learning/ANCHOR_BRIDGE.md) connects the measurement and control foundations to this argument. Use it alongside the [30-milestone map](../learning/MILESTONES.md), whose two phases develop the prerequisites and then assemble the complete result. The specialist proof route above remains authoritative for exact statements and technical detail.
+
+## [Learning temperature with an unknown chemical potential](extension.md)
+
+An unknown initial chemical potential in a compact interior interval leaves the optimal squared log-temperature risk at Θ(min{1,B/(r+τ)}) for one XX bath preparation with known dynamics.

@@ -14,6 +14,10 @@ On any fixed temperature interval, the optimal worst-case squared log-temperatur
 
 The constants depend on the known field and temperature interval and are uniform over probe number, memory size, and the strength and speed of controls within the contacted region. The corresponding root-mean-square log-temperature error scales as $`(r+Jt/\hbar)^{-1/2}`$.
 
+## When the initial chemical potential is unknown
+
+The same interior cold-octave law holds uniformly for an unknown preparation offset in a known compact interval inside the band. A bank of orthogonal modes locates the Fermi crossing and two nearby counts determine its slope. The [full proof](science/extension.md) handles the dependence caused by selecting those counts from one preparation. See the [packet check](verification/check_extension.py).
+
 ## How the budget changes at low temperature
 
 For a fixed gapless field in the interior of the XX band, take the dimensionless inverse temperature $`b=J/(k_{\mathrm B}T)`$ in a known octave $`[B,2B]`$. As $`B`$ grows, the [uniform low-temperature theorem](science/low_temperature.md#uniform-minimax-law) gives
