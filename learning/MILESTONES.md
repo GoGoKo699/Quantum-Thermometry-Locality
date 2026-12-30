@@ -429,3 +429,9 @@ The converse starts at the controlled boundary and reaches a statement about eve
 **Conceptual connection.** The result identifies a resource limit on acquiring initially encoded information. Arbitrary apparatus at a fixed contact may improve constants or implementation, while the controlled Markov comparison exposes the cost of treating thermal information supply as unrestricted.
 
 **Sources.** Anchor: WM §§2.2, 2.7, 3.2, and 4.2, pp. 54, 85, 99, and 149. Science: [canonical theorem](../science/model_and_results.md#theorem-optimal-contact-and-time-scaling); [converse meaning](../science/locality_converse.md#what-the-proof-establishes); [matching construction](../science/counted_sensor.md#5-spatial-access-and-the-joint-law); [physical interpretation](../science/physical_consequences.md#what-the-precision-law-says); [operational Markov consequence](../science/physical_consequences.md#an-operational-obstruction-to-uniform-markov-accuracy). See the [uniform low-temperature law](../science/low_temperature.md#uniform-minimax-law). Finish with the [space and time comparison at the edge](../science/band_edge.md).
+
+## Apply the final milestone
+
+Derive the two-frequency inverse from the logits, then compare a threshold crossing chosen by the last overfilled bin with the prefix maximizer. Identify which argument avoids a growing multiple-comparison factor.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

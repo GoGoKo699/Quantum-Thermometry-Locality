@@ -100,3 +100,8 @@ Preserve these distinctions when explaining or editing:
 - The one educational anchor supplies measurement and control foundations.
   Primary research citations remain necessary for attribution and imported
   tools; they do not constitute additional assigned textbooks.
+
+## Learning temperature with an unknown chemical potential
+
+- [Model and proof](science/extension.md) — An unknown initial chemical potential in a compact interior interval leaves the optimal squared log-temperature risk at Θ(min{1,B/(r+τ)}) for one XX bath preparation with known dynamics.
+- [Finite check](verification/check_extension.py)
