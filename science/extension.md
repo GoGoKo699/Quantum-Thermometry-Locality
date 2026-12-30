@@ -33,10 +33,10 @@ Use scaled coordinates $`a=b/B\in[1,2]`$ and $`x=B\mu`$. For every integer $`j`$
 p_j(a,x)=\ell(a(j-x)),\qquad \ell(z)=(1+e^z)^{-1}.
 ```
 
-We construct $`M`$ orthonormal modes per bin, mutually orthogonal also across bins, with $`M\asymp (r+\tau)/B`$ whenever the latter ratio is sufficiently large. Write $`m_j(a,x)`$ for the **actual expected occupation fraction** in bin $`j`$. For any fixed small $`\epsilon\gt0`$ we can ensure uniformly
+We construct $`M`$ orthonormal modes per bin, mutually orthogonal also across bins, with $`M\asymp (r+\tau)/B`$ whenever the latter ratio is sufficiently large. Write $`m_j(a,x)`$ for the **actual expected occupation fraction** in bin $`j`$. Write norm for the Euclidean or Hilbert-space norm, as appropriate. For any fixed small $`\epsilon\gt0`$ we can ensure uniformly
 
 ```math
-|m_j-p_j|+\|\nabla_{a,x}(m_j-p_j)\|\le\epsilon .
+|m_j-p_j|+\mathrm{norm}(\nabla_{a,x}(m_j-p_j))\le\epsilon .
 ```
 
 Constants, including the required budget ratio, may depend on this fixed tolerance. The fit below uses the actual means, so a fixed energy resolution does not create residual bias.
@@ -55,19 +55,19 @@ For spatial access put the windows within the first $`r`$ sites. For temporal ac
 Here are details of uniform accuracy. On the full line the sine envelope gives energy and velocity residual norms at most $`2\pi/(L+1)`$ around each carrier by taking the first difference. For a time window centered at $`s_0`$ the backwards packet $`\phi=e^{ih\tau}\psi_j`$ satisfies
 
 ```math
-\|(X-s_0+\tau v(k_j))\phi\|
+\mathrm{norm}((X-s_0+\tau v(k_j))\phi)
 \le L+2\pi\tau/(L+1).
 ```
 
-This follows by Fourier differentiation, as in the [packet transport calculation](low_temperature.md#one-site-temporal-readout). Its norm outside the bath is bounded by twice the right side divided by $`v_0\tau`$. A lead of length $`O(\tau)`$ suffices. Keeping its far end at distance at least $`16e\tau`$ from the windows changes each backwards vector by at most $`2\sum_{l\ge16e\tau}(2\tau)^l/l!`$ by the hopping expansion. Let $`q`$ be the actual bath component. Thus $`\|\phi-q\|`$ is uniformly small. For a spatial window take $`\phi=q=\psi_j`$.
+This follows by Fourier differentiation, as in the [packet transport calculation](low_temperature.md#one-site-temporal-readout). Its norm outside the bath is bounded by twice the right side divided by $`v_0\tau`$. A lead of length $`O(\tau)`$ suffices. Keeping its far end at distance at least $`16e\tau`$ from the windows changes each backwards vector by at most $`2\sum_{l\ge16e\tau}(2\tau)^l/l!`$ by the hopping expansion. Let $`q`$ be the actual bath component. Thus $`\mathrm{norm}(\phi-q)`$ is uniformly small. For a spatial window take $`\phi=q=\psi_j`$.
 
 For any fixed $`\eta\gt0`$ choose $`K`$ so that the scaled carrier rounding error is below $`\eta/2`$. Outside $`|BE-j|\le\eta`$ the full-line spectral norm of the packet is at most $`4\pi/(K\eta)`$ by the energy residual and invariance under free evolution. Odd extension of $`q`$ from the bath intertwines the half-line and full-line Hamiltonians. Reflection commutes with spectral projections, so its half-line off-band norm is at most
 
 ```math
-\sqrt2\left(\frac{4\pi}{K\eta}+\|\phi-q\|\right).
+\sqrt2\left(\frac{4\pi}{K\eta}+\mathrm{norm}(\phi-q)\right).
 ```
 
-The expected occupation is $`\langle q,f_{b,\mu}(h_B)q\rangle`$. As functions of $`y=BE`$, the logistic $`\ell(a(y-x))`$ and its two parameter derivatives are uniformly bounded and uniformly Lipschitz in $`y`$. Indeed the only extra factors are powers of $`y-x`$ multiplying exponentially decaying derivatives. Integrate over the band and its complement, using also $`1-\|q\|^2\le 2\|\phi-q\|`$. First choose $`\eta`$ small, then $`K`$ large, then the fixed threshold on the budget ratio and $`B`$ large. This proves the claimed uniform accuracy of the means and gradients. Only per-mode accuracy was used.
+The expected occupation is $`\langle q,f_{b,\mu}(h_B)q\rangle`$. As functions of $`y=BE`$, the logistic $`\ell(a(y-x))`$ and its two parameter derivatives are uniformly bounded and uniformly Lipschitz in $`y`$. Indeed the only extra factors are powers of $`y-x`$ multiplying exponentially decaying derivatives. Integrate over the band and its complement, using also $`1-\mathrm{norm}(q)^2\le 2\mathrm{norm}(\phi-q)`$. First choose $`\eta`$ small, then $`K`$ large, then the fixed threshold on the budget ratio and $`B`$ large. This proves the claimed uniform accuracy of the means and gradients. Only per-mode accuracy was used.
 
 ## Locating the crossing without a search penalty
 
